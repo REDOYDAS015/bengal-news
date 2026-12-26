@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Newsroom | Bengal News</title>
+
+  <link rel="stylesheet" href="css/01-tokens.css">
+  <link rel="stylesheet" href="css/02-structure.css">
+  <link rel="stylesheet" href="css/03-editorial.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <p class="site-tagline">বাংলার প্রতিদিন, মানুষের কথা</p>
+    <h1 class="site-logo">BENGAL NEWS</h1>
+    <p class="edition-line">বাংলাদেশের স্থানীয় সংবাদপত্র</p>
+
+    <nav class="main-nav">
+      <a href="index.html">প্রচ্ছদ</a>
+      <a href="desks.html">সংবাদ বিভাগ</a>
+      <a href="story.html">বিস্তারিত সংবাদ</a>
+      <a href="newsroom.html">নিউজরুম</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container newsroom-page">
+
+  <section class="page-heading">
+    <p class="category-label">ABOUT OUR NEWSROOM</p>
+    <h1>আমাদের নিউজরুম</h1>
+    <p>
+      দায়িত্বশীল সাংবাদিকতা, নির্ভরযোগ্য তথ্য এবং
+      জনস্বার্থকে গুরুত্ব দিয়ে Bengal News-এর যাত্রা।
+    </p>
+  </section>
+
+  <section class="staff-section">
+
+    <h2>সম্পাদকীয় টিম</h2>
+
+    <div class="staff-grid">
+
+      <article class="staff-card">
+        <div class="staff-avatar">সম্পা</div>
+        <h3>সম্পাদক</h3>
+        <p>সম্পাদকীয় নীতি ও সংবাদ যাচাই</p>
+        <span class="staff-role">EDITOR</span>
+      </article>
+
+      <article class="staff-card">
+        <div class="staff-avatar">প্রতি</div>
+        <h3>প্রতিবেদক</h3>
+        <p>স্থানীয় সংবাদ সংগ্রহ ও প্রতিবেদন</p>
+        <span class="staff-role">REPORTER</span>
+      </article>
+
+      <article class="staff-card">
+        <div class="staff-avatar">ছবি</div>
+        <h3>ফটো সাংবাদিক</h3>
+        <p>সংবাদের জন্য ছবি ও দৃশ্য সংগ্রহ</p>
+        <span class="staff-role">PHOTO DESK</span>
+      </article>
+
+      <article class="staff-card">
+        <div class="staff-avatar">সম্পা</div>
+        <h3>সহ-সম্পাদক</h3>
+        <p>লেখা সম্পাদনা ও ভাষার মান বজায় রাখা</p>
+        <span class="staff-role">SUB EDITOR</span>
+      </article>
+
+    </div>
+
+  </section>
+
+  <section class="reader-section">
+
+    <div class="reader-intro">
+      <p class="category-label">READER CONTRIBUTION</p>
+      <h2>আপনার কাছে কি কোনো সংবাদ আছে?</h2>
+      <p>
+        আপনার এলাকার কোনো ঘটনা, সমস্যা বা জনস্বার্থসংশ্লিষ্ট
+        তথ্য আমাদের জানাতে নিচের ফর্মটি ব্যবহার করুন।
+      </p>
+    </div>
+
+    <form class="reader-form" action="#form-success">
+
+      <div class="form-group">
+        <label for="reader-name">আপনাFilter/label>
+        <input
+          type="tearia-label    id="reader-name"
+          name="reader-name"
+          placeholder="আপনার নাম লিখুন"
+          required
+          minlength="2">
+      </div>
+
+      <div class="form-group">
+        <label for="reader-email">ইমেইল ঠিকানা</label>
+        <input
+          type="email"
+          id="reader-email"
+          name="reader-email"
+          placeholder="examplinputil.com"
+          required>
+      </div>
+
+      <div class="form-group">
+        <label for="news-category">সংবাদের বিভাগ</label>
+        <select id="news-category" name="news-category" required>
+          <option value="">বিভাগ নির্বাচন করুন</option>
+          <option value="local">স্থানীয় সংবাদ</option>
+          <option value="education">শিক্ষা</option>
+          <option value="economy">অর্থনীতি</option>
+          <option value="environment">পরিবেশ</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="news-title">সংবাদের শিরোনাম</label>
+        <input
+          type="text"
+          id="news-title"
+          name="news-title"
+          placeholder="সংবাদের শিরোনাম লিখুন"
+          required>
+      </div>
+
+      <div class="form-group">
+        <label for="news-details">সংবাদের বিস্তারিত</label>
+        <textarea
+          id="news-details"
+          name="news-details"
+          rows="6"
+          placeholder="ঘটনার বিস্তারিত লিখুন"
+          required
+          minlength="20"></textarea>
+      </div>
+
+      <button type="submit" class="submit-button">
+        সংবাদ জমা দিন
+      </button>
+
+    </form>
+
+  </section>
+
+  <div id="form-success" class="success-modal">
+    <div class="success-content">
+      <h2>ধন্যবাদ!</h2>
+      <p>
+        আপনার ফর্মটি নমুনা হিসেবে জমা দেওয়ার চেষ্টা করা হয়েছে।
+        এই প্রকল্পে কোনো সার্ভার সংযুক্ত নেই, তাই তথ্য সংরক্ষিত হয়নি।
+      </p>
+      <a href="newsroom.html" class="close-modal">বন্ধ করুন</a>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <h2>BENGAL NEWS</h2>
+    <p>বাংলার প্রতিদিন, মানুষের কথা</p>
+    <p>© 2026 Bengal News | PGDIT-19 Project</p>
+  </div>
+</footer>
+
+</body>
+</html>

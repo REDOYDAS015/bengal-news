@@ -1,0 +1,374 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bengal News-এর স্থানীয় সংবাদ, শিক্ষা, অর্থনীতি ও পরিবেশ বিষয়ক প্রতিবেদন।">
+  <title>সংবাদ বিভাগ | Bengal News</title>
+
+  <link rel="stylesheet" href="css/01-tokens.css">
+  <link rel="stylesheet" href="css/02-structure.css">
+  <link rel="stylesheet" href="css/03-editorial.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "Noto Sans Bengali", Arial, sans-serif;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: "Noto Serif Bengali", Georgia, serif;
+    }
+  </style>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main-content">মূল সংবাদে যান</a>
+
+  <!-- Top Header -->
+  <div class="top-header">
+    <div class="container top-header-inner">
+      <span>বাংলাদেশের স্থানীয় সংবাদ</span>
+      <span>স্বাধীন ডিজিটাল সংবাদমাধ্যম</span>
+    </div>
+  </div>
+
+  <!-- Masthead -->
+  <header class="masthead">
+    <div class="container">
+      <p class="masthead-kicker">THE INDEPENDENT DIGITAL NEWSROOM</p>
+      <a class="site-logo" href="index.html">BENGAL NEWS</a>
+      <p class="tagline">বাংলার প্রতিদিন, মানুষের কথা</p>
+      <p class="edition-line">নোয়াখালী থেকে সারা বাংলাদেশ</p>
+    </div>
+  </header>
+
+  <!-- Main Navigation -->
+  <nav class="main-nav" aria-label="প্রধান নেভিগেশন">
+    <div class="container nav-inner">
+      <a href="index.html">প্রচ্ছদ</a>
+      <a href="desks.html" aria-current="page">সংবাদ বিভাগ</a>
+      <a href="story.html">বিশেষ প্রতিবেদন</a>
+      <a href="newsroom.html">আমাদের পরিচিতি</a>
+    </div>
+  </nav>
+
+  <!-- Page Content -->
+  <main id="main-content" class="container desk-archive">
+
+    <header class="desk-page-heading">
+      <p class="section-kicker">BENGAL NEWS / NEWS DESK</p>
+      <h1>সংবাদ বিভাগের আর্কাইভ</h1>
+      <p>
+        স্থানীয় জনজীবন, শিক্ষা, অর্থনীতি ও পরিবেশের গুরুত্বপূর্ণ
+        বিষয়গুলো পড়ুন আমাদের বিভাগভিত্তিক সংবাদ সংগ্রহে।
+      </p>
+    </header>
+
+    <div class="archive-note">
+      <strong>শিক্ষামূলক প্রজেক্টের নমুনা কনটেন্ট:</strong>
+      নিচের প্রতিবেদনগুলো ওয়েবসাইটের ডিজাইন প্রদর্শনের জন্য তৈরি।
+      এগুলোকে যাচাই করা বাস্তব সংবাদ হিসেবে প্রকাশ করবেন না।
+    </div>
+
+    <!-- CSS Radio Filter -->
+    <section class="filter-section" aria-label="সংবাদ বিভাগ নির্বাচন">
+
+      <h2 class="filter-heading">বিভাগ অনুযায়ী সংবাদ দেখুন</h2>
+
+      <div class="filter-panel">
+
+        <input
+          class="filter-input"
+          type="radio"
+          name="news-category"
+          id="filter-all"
+          checked
+        >
+        <label class="filter-label" for="filter-all">সব সংবাদ</label>
+
+        <input
+          class="filter-input"
+          type="radio"
+          name="news-category"
+          id="filter-local"
+        >
+        <label class="filter-label" for="filter-local">স্থানীয় সংবাদ</label>
+
+        <input
+          class="filter-input"
+          type="radio"
+          name="news-category"
+          id="filter-education"
+        >
+        <label class="filter-label" for="filter-education">শিক্ষা</label>
+
+        <input
+          class="filter-input"
+          type="radio"
+          name="news-category"
+          id="filter-economy"
+        >
+        <label class="filter-label" for="filter-economy">অর্থনীতি</label>
+
+        <input
+          class="filter-input"
+          type="radio"
+          name="news-category"
+          id="filter-environment"
+        >
+        <label class="filter-label" for="filter-environment">পরিবেশ</label>
+
+        <!-- News Cards -->
+        <div class="desk-grid">
+
+          <!-- Story 1 -->
+          <article class="news-card local horizontal-card">
+            <a href="story.html" class="card-image">
+              <figure> class= "desk-photo">          
+              <img src="assets/news-1.jpg"
+                   alt="নোয়াখালীর একটি স্থানীয় সড়কের দৃশ্য"
+                <figcaption>ছবি: [আলোকচিত্রী বা ছবির উৎসের নাম]</figcaption>
+</figure>
+                   loading="lazy">
+            </figure>
+            </a>
+            <div class="card-content">
+              <span class="category-label">স্থানীয় সংবাদ</span>
+              <h3>
+                <a href="story.html">
+                  নোয়াখালীর গ্রামীণ সড়ক উন্নয়ন নিয়ে স্থানীয়দের প্রত্যাশা
+                </a>
+              </h3>
+              <p>
+                যোগাযোগব্যবস্থার উন্নয়ন স্থানীয় মানুষের দৈনন্দিন জীবন,
+                শিক্ষা ও ব্যবসায় কী ধরনের ভূমিকা রাখতে পারে—তা নিয়ে
+                একটি নমুনা প্রতিবেদন।
+              </p>
+              <span class="story-meta">নমুনা প্রতিবেদন · ৫ মিনিট পাঠ</span>
+            </div>
+          </article>
+
+          <!-- Story 2 -->
+          <article class="news-card local vertical-card">
+            <a href="story.html" class="card-image">
+              <figure> class= "desk-photo">  
+              <img src="assets/news-2.jpg"
+                   alt="গ্রামীণ এলাকার বাজার"
+                <figcaption>ছবি: [আলোকচিত্রী বা ছবির উৎসের নাম]</figcaption>
+</figure>
+                   loading="lazy">
+              </figure>
+            </a>
+            <div class="card-content">
+              <span class="category-label">স্থানীয় সংবাদ</span>
+              <h3>
+                <a href="story.html">
+                  স্থানীয় বাজার ও জনসেবার সুযোগ বাড়ানোর ভাবনা
+                </a>
+              </h3>
+              <p>
+                বাজার ব্যবস্থাপনা ও নাগরিক সুবিধা নিয়ে স্থানীয়
+                পর্যায়ে আলোচনার একটি নমুনা চিত্র।
+              </p>
+              <span class="story-meta">নমুনা প্রতিবেদন · ৪ মিনিট পাঠ</span>
+            </div>
+          </article>
+
+          <!-- Story 3 -->
+          <article class="news-card education vertical-card">
+            <a href="story.html" class="card-image">
+             <figure> class= "desk-photo">  
+              <img src="assets/news-3.jpg"
+                
+                   alt="শিক্ষার্থীদের শ্রেণিকক্ষে পড়াশোনা"
+                
+                 <figcaption>ছবি: [আলোকচিত্রী বা ছবির উৎসের নাম]</figcaption>
+</figure>  loading="lazy">
+             </figure>
+            </a>
+            <div class="card-content">
+              <span class="category-label">শিক্ষা</span>
+              <h3>
+                <a href="story.html">
+                  ডিজিটাল শিক্ষায় গ্রামীণ শিক্ষার্থীদের নতুন সম্ভাবনা
+                </a>
+              </h3>
+              <p>
+                প্রযুক্তিনির্ভর শিক্ষা কীভাবে শিক্ষার্থীদের
+                শেখার সুযোগ বাড়াতে পারে, সেই বিষয় তুলে ধরা হয়েছে।
+              </p>
+              <span class="story-meta">নমুনা প্রতিবেদন · ৬ মিনিট পাঠ</span>
+            </div>
+          </article>
+
+          <!-- Story 4 -->
+          <article class="news-card education horizontal-card">
+            <a href="story.html" class="card-image">
+              <figure> class= "desk-photo">  
+              <img src="assets/news-4.jpg"
+                   alt="শিক্ষাপ্রতিষ্ঠানের পাঠাগার"
+                <figcaption>ছবি: [আলোকচিত্রী বা ছবির উৎসের নাম]</figcaption>
+</figure>
+                   loading="lazy">
+              </figure>
+            </a>
+            <div class="card-content">
+              <span class="category-label">শিক্ষা</span>
+              <h3>
+                <a href="story.html">
+                  বিদ্যালয়ের পাঠাগার: বই পড়ার অভ্যাস গড়ার গুরুত্বপূর্ণ স্থান
+                </a>
+              </h3>
+              <p>
+                শিক্ষার্থীদের জ্ঞানচর্চা ও সৃজনশীলতা বিকাশে
+                পাঠাগারের ভূমিকা নিয়ে একটি নমুনা ফিচার।
+              </p>
+              <span class="story-meta">নমুনা প্রতিবেদন · ৫ মিনিট পাঠ</span>
+            </div>
+          </article>
+
+          <!-- Story 5 -->
+          <article class="news-card economy vertical-card">
+            <a href="story.html" class="card-image">
+             <figure> class= "desk-photo">  
+              <img src="assets/news-5.jpg"
+                   alt="স্থানীয় ক্ষুদ্র ব্যবসা"
+                <figcaption>ছবি: [আলোকচিত্রী বা ছবির উৎসের নাম]</figcaption>
+</figure>
+        loading="lazy">
+             </figure>
+            </a>
+            <div class="card-content">
+              <span class="category-label">অর্থনীতি</span>
+              <h3>
+                <a href="story.html">
+                  ক্ষুদ্র উদ্যোক্তা ও স্থানীয় অর্থনীতির সম্ভাবনা
+                </a>
+              </h3>
+              <p>
+                ছোট ব্যবসা, কর্মসংস্থান এবং স্থানীয় অর্থনৈতিক
+                কর্মকাণ্ডের সম্পর্ক নিয়ে একটি নমুনা প্রতিবেদন।
+              </p>
+              <span class="story-meta">নমুনা প্রতিবেদন · ৪ মিনিট পাঠ</span>
+            </div>
+          </article>
+
+          <!-- Story 6 -->
+          <article class="news-card economy horizontal-card">
+            <a href="story.html" class="card-image">
+              <figure> class= "desk-photo">  
+              <img src="assets/news-6.jpg"
+                   alt="কৃষিপণ্য ও স্থানীয় বাজার"
+                <figcaption>ছবি: [আলোকচিত্রী বা ছবির উৎসের নাম]</figcaption>
+</figure>
+                   loading="lazy">
+              </figure>
+            </a>
+            <div class="card-content">
+              <span class="category-label">অর্থনীতি</span>
+              <h3>
+                <a href="story.html">
+                  কৃষিপণ্যের বাজারজাতকরণে যোগাযোগব্যবস্থার গুরুত্ব
+                </a>
+              </h3>
+              <p>
+                কৃষক থেকে ভোক্তা পর্যন্ত পণ্য পৌঁছানোর পথে
+                পরিবহন ও বাজার ব্যবস্থার ভূমিকা তুলে ধরা হয়েছে।
+              </p>
+              <span class="story-meta">নমুনা প্রতিবেদন · ৫ মিনিট পাঠ</span>
+            </div>
+          </article>
+
+          <!-- Story 7 -->
+          <article class="news-card environment vertical-card">
+            <a href="story.html" class="card-image">
+             figure> class= "desk-photo">  
+              <img src="assets/news-7.jpg"
+                   alt="বাংলাদেশের নদী ও প্রাকৃতিক পরিবেশ"
+                <figcaption>ছবি: [আলোকচিত্রী বা ছবির উৎসের নাম]</figcaption>
+</figure>
+                   loading="lazy">
+            </figure>
+            </a>
+            <div class="card-content">
+              <span class="category-label">পরিবেশ</span>
+              <h3>
+                <a href="story.html">
+                  নদী ও জলাশয় সংরক্ষণে স্থানীয় উদ্যোগের প্রয়োজন
+                </a>
+              </h3>
+              <p>
+                প্রাকৃতিক সম্পদ রক্ষা এবং পরিবেশ সচেতনতা তৈরিতে
+                স্থানীয় মানুষের অংশগ্রহণের গুরুত্ব।
+              </p>
+              <span class="story-meta">নমুনা প্রতিবেদন · ৬ মিনিট পাঠ</span>
+            </div>
+          </article>
+
+          <!-- Story 8 -->
+          <article class="news-card environment horizontal-card">
+            <a href="story.html" class="card-image">
+              figure> class= "desk-photo">  
+              <img src="assets/news-8.jpg"
+                   alt="সবুজ গাছপালা ও গ্রামীণ পরিবেশ"
+                <figcaption>ছবি: [আলোকচিত্রী বা ছবির উৎসের নাম]</figcaption>
+</figure>
+                   loading="lazy">
+            </figure>
+            </a>
+            <div class="card-content">
+              <span class="category-label">পরিবেশ</span>
+              <h3>
+                <a href="story.html">
+                  সবুজ এলাকা রক্ষায় নাগরিক সচেতনতার ভূমিকা
+                </a>
+              </h3>
+              <p>
+                বৃক্ষরোপণ, পরিচ্ছন্নতা এবং পরিবেশবান্ধব অভ্যাস
+                গড়ে তোলার বিষয়ে একটি নমুনা ফিচার।
+              </p>
+              <span class="story-meta">নমুনা প্রতিবেদন · ৪ মিনিট পাঠ</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="archive-bottom">
+      <h2>আরও পড়ুন</h2>
+      <p>
+        আমাদের বিশেষ প্রতিবেদন পড়তে নিচের লিংকে যান।
+      </p>
+      <a class="read-more-link" href="story.html">
+        বিশেষ প্রতিবেদন পড়ুন →
+      </a>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <h2>BENGAL NEWS</h2>
+      <p>বাংলার প্রতিদিন, মানুষের কথা</p>
+      <div class="footer-links">
+        <a href="index.html">প্রচ্ছদ</a>
+        <a href="desks.html">সংবাদ বিভাগ</a>
+        <a href="story.html">বিশেষ প্রতিবেদন</a>
+        <a href="newsroom.html">আমাদের পরিচিতি</a>
+      </div>
+      <p class="copyright">
+        © 2026 Bengal News. Educational project.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
